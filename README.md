@@ -102,10 +102,20 @@ Step14. click on debug and simulate using simulation as shown below
 
 
 ## Output screen shots of proteus  :
- 
+
+
+<img width="1403" height="886" alt="Screenshot 2026-11-30 110707" src="https://github.com/user-attachments/assets/9581cd90-c38f-4887-936e-a19f4ed2455f" />
+
+
+
+ <img width="1427" height="905" alt="Screenshot 2026-11-30 110549" src="https://github.com/user-attachments/assets/64ad1ff0-4b17-4cc6-8410-6fa14174b549" />
+
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
- 
+
+
+ <img width="895" height="761" alt="image" src="https://github.com/user-attachments/assets/9e988f0c-bfc8-49a3-bfab-d8b877a89771" />
+
 
 ## DUTY CYCLE AND FREQUENCY CALCULATION 
 FOR PULSE AT 500
