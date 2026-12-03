@@ -363,30 +363,6 @@ void assert_failed(uint8_t *file, uint32_t line)
  <img width="895" height="761" alt="image" src="https://github.com/user-attachments/assets/9e988f0c-bfc8-49a3-bfab-d8b877a89771" />
 
 
-## DUTY CYCLE AND FREQUENCY CALCULATION 
-FOR PULSE AT 500
-
-TON = 
-TOFF=
-TOTAL TIME = 
-FREQUENCY = 1/(TOTAL TIME)
-
-FOR PULSE AT 700
-
-TON = 
-TOFF=
-TOTAL TIME = 
-FREQUENCY = 1/(TOTAL TIME)
-
-
-FOR PULSE AT 900
-
-TON = 
-TOFF=
-TOTAL TIME = 
-FREQUENCY = 1/(TOTAL TIME)
-
-
 ## Result :
 A PWM Signal is generated using the following frequency and various duty cycles are simulated 
 
